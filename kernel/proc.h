@@ -88,6 +88,8 @@ struct usyscall;
 // Per-process state
 struct proc {
   struct spinlock lock;
+ 
+ 
 
 #ifdef LAB_PGTBL
   struct usyscall *usyscall;
